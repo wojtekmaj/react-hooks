@@ -29,6 +29,5 @@ export default function useDebouncedEffect(
         cleanup();
       }
     };
-    // biome-ignore lint/correctness/useExhaustiveDependencies: Ommitted debounceTime so it is not called every time it changes
   }, deps);
 }
