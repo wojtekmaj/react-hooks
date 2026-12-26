@@ -68,5 +68,5 @@
     "url": "git+https://github.com/wojtekmaj/react-hooks.git"
   },
   "funding": "https://github.com/wojtekmaj/react-hooks?sponsor=1",
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.19.0"
 }
